@@ -275,7 +275,7 @@
 		"babel-loader": "8.2.3",
 		"babel-plugin-istanbul": "6.1.1",
 		"eslint": "^6.4.0",
-		"mocha": "^8.1.2",
+		"mocha": "^11.7.5",
 		"node-polyfill-webpack-plugin": "^1.1.4",
 		"nyc": "15.1.0",
 		"raw-loader": "^4.0.2",
@@ -283,11 +283,11 @@
 		"typescript": "^4.7.2",
 		"vm-browserify": "^1.1.2",
 		"vsce": "^2.7.0",
-		"webpack": "^5.67.0",
+		"webpack": "^5.105.4",
 		"webpack-cli": "^4.10.0"
 	},
 	"dependencies": {
-		"@babel/runtime": "^7.18.9",
+		"@babel/runtime": "^7.28.6",
 		"ietf-language-tag-regex": "^0.0.5",
 		"slash": "^4.0.0",
 		"vscode-uri": "^3.0.3",
